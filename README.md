@@ -1,4 +1,8 @@
-# 🧱 Deep Research From Scratch 
+# 🧱 Deep Research From Scratch
+
+![Progress](https://progress-bar.dev/40)
+
+> **Personal fork / learning copy** — Working through [LangChain's deep research from scratch](https://github.com/langchain-ai/deep_research_from_scratch) tutorial notebooks to build a deep research system step by step.
 
 Deep research has broken out as one of the most popular agent applications. [OpenAI](https://openai.com/index/introducing-deep-research/), [Anthropic](https://www.anthropic.com/engineering/built-multi-agent-research-system), [Perplexity](https://www.perplexity.ai/hub/blog/introducing-perplexity-deep-research), and [Google](https://gemini.google/overview/deep-research/?hl=en) all have deep research products that produce comprehensive reports using [various sources](https://www.anthropic.com/news/research) of context. There are also many [open](https://huggingface.co/blog/open-deep-research) [source](https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart) implementations. We built an [open deep researcher](https://github.com/langchain-ai/open_deep_research) that is simple and configurable, allowing users to bring their own models, search tools, and MCP servers. In this repo, we'll build a deep researcher from scratch! Here is a map of the major pieces that we will build:
 
@@ -39,7 +43,7 @@ export PATH="/Users/$USER/.local/bin:$PATH"
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/langchain-ai/deep_research_from_scratch
+git clone https://github.com/ssahilkhan/deep-research-from-scratch
 cd deep_research_from_scratch
 ```
 
@@ -201,4 +205,27 @@ This repo contains 5 tutorial notebooks that build a deep research system from s
 - **State Management**: Complex state flows across subgraphs and nodes
 - **Protocol Integration**: MCP servers and tool ecosystems
 
-Each notebook builds on the previous concepts, culminating in a production-ready deep research system that can handle complex, multi-faceted research queries with intelligent scoping and coordinated execution. 
+Each notebook builds on the previous concepts, culminating in a production-ready deep research system that can handle complex, multi-faceted research queries with intelligent scoping and coordinated execution.
+
+---
+
+## 📈 Personal Progress
+
+| Notebook | Title | Status |
+|----------|-------|--------|
+| 1 | User Clarification and Brief Generation | ✅ Complete |
+| 2 | Research Agent with Custom Tools | ✅ Complete |
+| 3 | Research Agent with MCP | ⬜ Pending |
+| 4 | Research Supervisor | ⬜ Pending |
+| 5 | Full Multi-Agent Research System | ⬜ Pending |
+
+## 🔭 Future Scope
+
+- [ ] Complete remaining notebooks (3–5)
+- [ ] Add custom MCP server integrations
+- [ ] Experiment with different LLM backends (local models via Ollama)
+- [ ] Add evaluation benchmarks for research quality
+- [ ] Streamlit dashboard for interactive research queries
+- [ ] Persistent research history and export (PDF/Markdown)
+- [ ] Web search API alternatives (SerpAPI, Bing)
+- [ ] Multi-language report generation
